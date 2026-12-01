@@ -1,9 +1,5 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | Daniel S | **Reg. No.:** | 26003789 |
-|---|---|---|---|
-| **Date:** | 01-12-2026 | **Batch / Section:** | 19EE305 |
-
 ---
 
 ## AIM
